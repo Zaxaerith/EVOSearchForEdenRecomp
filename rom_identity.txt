@@ -1,0 +1,26 @@
+# ROM identity for E.V.O.: Search for Eden — the single source of truth.
+#
+# Read by three consumers, so a revision change is made once, here:
+#   - the build   (CMake generates snesrecomp_rom_identity.h from this file)
+#   - tools/regen.sh
+#   - .github/workflows/release.yml
+#
+# Format is `key = value`, one per line; `#` starts a comment. Values may be
+# quoted. Leaving a digest empty means the build cannot verify a ROM it is
+# handed — it will say so rather than accept it.
+
+display_name    = E.V.O.: Search for Eden
+rom_file        = E.V.O. - Search for Eden (USA).sfc
+# Every digest of the bare image (copier header stripped), so the Retro
+# catalog can take a submission's identity from this file rather than ask
+# the submitter to hash the ROM again. The build verifies on crc32/sha256.
+expected_crc32  = dd49911e
+expected_md5    = 2ffd5027d32f0ec5326981ee1be1ca32
+expected_sha1   = ba6386d52c6f032225e299812e6f03e41fe8d0ff
+expected_sha256 = 8481e47381bd98c27b9782b5727a5d5f0976fbb3aa3df25c2c42aa37e0586815
+rom_size        = 1572864
+mapping         = lorom
+region          = USA
+# What a mod package's [[target]] game_id must name to apply to this title
+# (snesrecomp/docs/MOD_PACKAGES.md). Stable across revisions on purpose.
+game_id         = evosearchforeden-usa
