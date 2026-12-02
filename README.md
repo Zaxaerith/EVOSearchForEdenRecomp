@@ -3,7 +3,7 @@
 A native recompilation of **E.V.O.: Search for Eden** (USA), built on
 [snesrecomp](https://github.com/RetroPortingToolKit/snesrecomp).
 
-Evolution-themed action RPG for the SNES (SlowROM LoROM, 8 KiB battery-backed SRAM).
+Evolution-themed action RPG for the SNES (No-Intro USA, 1.5 MiB SlowROM LoROM, 8 KiB battery-backed SRAM).
 
 
 
@@ -13,10 +13,15 @@ Evolution-themed action RPG for the SNES (SlowROM LoROM, 8 KiB battery-backed SR
 
 ## Status
 
-Scaffolded on 2026-12-01 — **not yet a working port.** The layout, build,
-regeneration pipeline, CI, and packaging are wired up; the game does not run
-until the host work in `src/game_rtl.c` is done. See
-[Porting from here](#porting-from-here).
+Working Hybrid AOT/LLE port (`recomp/symbols.toml` + `recomp/bank*.cfg`, built on
+`snesrecomp` `v0.3.0-alpha` and `recomp-ui`):
+
+- **AOT / LLE Configuration**: `461` tracked symbols (`54` `emit = true` in banks `$04/$06/$07/$1D/$27` plus `bank00` `auto_vectors` IRQ closure; `$00/$01/$03/$1E` isolated to LLE via `emit = false`), producing **`58` roots -> `69` exact AOT variants / `21` LLE variants** across `11` code banks (`14` generated C units).
+- **Chapter 1 Hybrid vs Pure-LLE Regression** (71-command script, `6,662` frames):
+  - **`11/11` checkpoints pixel-exact (`bgrx_diff = 0`)** and all periodic BMPs (`f=5600..6560`) byte-exact;
+  - `sram`, `vram`, `cgram`, `oam`, `ppuw`, and `dma` **`11/11` exact** with **`unresolved_abandons = 0`**;
+  - `enix_presents` (`f=300`), `mode7_system` (`f=1260`), and `title_push_start` (`f=3000`) match Pure-LLE across every dump including `wram` and `apu`; starting at `f=3146` (checkpoints `f=6213..6662`), `B04/B06/B07/B1D/B27` AOT block cycle batching introduces an approximate non-visual cycle offset in `wram` and `apu` while keeping pixels and PPU hardware state identical.
+- **SRAM & Real Windowed WASAPI**: Fresh-process load of the 8 KiB `.srm` (`sha256: 6f77f465...`, `100` non-zero bytes) matches Pure-LLE byte-for-byte; 600-frame windowed Windows/WASAPI audio (`32040 Hz` stereo, `512` samples) runs at **`59.92 FPS`** with **`dropped = 0`** (`dropped_audible = 0`, `drop_runs = 0`).
 
 ## ROM identity
 
@@ -39,7 +44,7 @@ revision fails immediately instead of producing subtly wrong output.
 
 ```sh
 git submodule update --init --recursive
-bash tools/regen.sh --rom /path/to/E.V.O. - Search for Eden (USA).sfc
+bash tools/regen.sh --rom "/path/to/E.V.O. - Search for Eden (USA).sfc"
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build -j
 ```
@@ -56,8 +61,14 @@ both from ever being committed.
 ## Run
 
 ```sh
-./build/EVOSearchForEdenSNESRecomp                     # launcher picks the ROM
-./build/EVOSearchForEdenSNESRecomp /path/to/E.V.O. - Search for Eden (USA).sfc # or name it and skip the launcher
+./build/EVOSearchForEdenSNESRecomp                                       # launcher picks the ROM
+./build/EVOSearchForEdenSNESRecomp "/path/to/E.V.O. - Search for Eden (USA).sfc"  # or name it and skip the launcher
+```
+
+On Windows, use `tools/play_capture.ps1` to launch the Release binary with temp directories locked under `.tmp/` and Tier-2 hotspot logs saved into `.tmp/manual_captures/`:
+
+```powershell
+pwsh -NoProfile -File tools\play_capture.ps1 -NoLauncher
 ```
 
 With no ROM on the command line the build opens the recomp-ui launcher: a ROM
@@ -79,7 +90,7 @@ than mis-executing ten frames in.
 | `src/` | Host code you own: `main.c`, `game_rtl.c` |
 | `src/gen/` | Generated C. Never committed — regenerate locally |
 | `snesrecomp/` | Framework submodule (owns `lib/recomp-net`, `lib/retcomm-rbengine`) |
-| `tools/` | `regen.sh` — the ROM → C pipeline |
+| `tools/` | `regen.sh` (ROM → C pipeline) and `play_capture.ps1` (Windows play + Tier-2 capture wrapper) |
 | `scripts/` | `package_release.sh` — player-facing zip |
 | `framework_pins.txt` | Exact framework commits this project was scaffolded against |
 
