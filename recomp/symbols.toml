@@ -18,4 +18,4135 @@ name = "I_NMI"
 addr = "8a81"
 bank = 0
 emit = false
-note = "Native NMI vector ($FFEA)"
+note = "Native NMI vector ($FFEA); VBlank $4212/$213E/$4210 sync"
+
+[[func]]
+name = "Fn_0081A1"
+addr = "81a1"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Boot PPU init (frame 0 cycle-exactness vs Pure-LLE)"
+
+[[func]]
+name = "Fn_00820D"
+addr = "820d"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "NMI indirect table dispatcher $00:82A3+3"
+
+[[func]]
+name = "Fn_00822A"
+addr = "822a"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Table lookup helper for $00:824C/$00:820D (frame 0 cycle-exactness)"
+
+[[func]]
+name = "Fn_00824C"
+addr = "824c"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Table dispatcher (preserves auto_quiescent deadline during boot)"
+
+[[func]]
+name = "Fn_008401"
+addr = "8401"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Boot/rare INIDISP helper 82A3[0] (23 hits, cycle-exact boot)"
+
+[[func]]
+name = "Fn_00840F"
+addr = "840f"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3[1]+0 PPU helper (836 hits, f0 cycle-exact boot)"
+
+[[func]]
+name = "Fn_00841B"
+addr = "841b"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3+tier2: 82A3[1]+3"
+
+[[func]]
+name = "Fn_008436"
+addr = "8436"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Boot-only PPU helper 82A3[2]+0 (1 hit, cycle-exact boot)"
+
+[[func]]
+name = "Fn_008445"
+addr = "8445"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3: 82A3[2]+3,82A3[3]+3,82A3[4]+3"
+
+[[func]]
+name = "Fn_00846B"
+addr = "846b"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Boot-only PPU helper 82A3[3]+0 (1 hit, cycle-exact boot)"
+
+[[func]]
+name = "Fn_00847C"
+addr = "847c"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Boot-only PPU helper 82A3[4]+0 (1 hit, cycle-exact boot)"
+
+[[func]]
+name = "Fn_00848A"
+addr = "848a"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3+tier2: 82A3[5]+0"
+
+[[func]]
+name = "Fn_008499"
+addr = "8499"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3: 82A3[5]+3,82A3[6]+3,82A3[7]+3"
+
+[[func]]
+name = "Fn_0084B1"
+addr = "84b1"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3+tier2: 82A3[6]+0"
+
+[[func]]
+name = "Fn_0084BA"
+addr = "84ba"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3+tier2: 82A3[7]+0"
+
+[[func]]
+name = "Fn_0084C3"
+addr = "84c3"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3: 82A3[8]+0"
+
+[[func]]
+name = "Fn_0084DC"
+addr = "84dc"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3: 82A3[9]+0"
+
+[[func]]
+name = "Fn_0084F5"
+addr = "84f5"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3: 82A3[10]+0"
+
+[[func]]
+name = "Fn_00850E"
+addr = "850e"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3: 82A3[11]+0"
+
+[[func]]
+name = "Fn_008527"
+addr = "8527"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3: 82A3[12]+0"
+
+[[func]]
+name = "Fn_008530"
+addr = "8530"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3: 82A3[13]+0"
+
+[[func]]
+name = "Fn_008539"
+addr = "8539"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3: 82A3[14]+0"
+
+[[func]]
+name = "Fn_008542"
+addr = "8542"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3: 82A3[15]+0"
+
+[[func]]
+name = "Fn_00854B"
+addr = "854b"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3+tier2: 82A3[16]+0"
+
+[[func]]
+name = "Fn_008553"
+addr = "8553"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3: 82A3[8]+3,82A3[9]+3,82A3[10]+3,82A3[11]+3 (+5)"
+
+[[func]]
+name = "Fn_008578"
+addr = "8578"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3: 82A3[17]+0"
+
+[[func]]
+name = "Fn_008595"
+addr = "8595"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3: 82A3[18]+0"
+
+[[func]]
+name = "Fn_00859E"
+addr = "859e"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3: 82A3[19]+0"
+
+[[func]]
+name = "Fn_0085BB"
+addr = "85bb"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3: 82A3[20]+0"
+
+[[func]]
+name = "Fn_0085C4"
+addr = "85c4"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3+tier2: 82A3[21]+0"
+
+[[func]]
+name = "Fn_0085CC"
+addr = "85cc"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3: 82A3[17]+3,82A3[18]+3,82A3[19]+3,82A3[20]+3 (+1)"
+
+[[func]]
+name = "Fn_0085E7"
+addr = "85e7"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3: 82A3[22]+0"
+
+[[func]]
+name = "Fn_008608"
+addr = "8608"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3: 82A3[23]+0"
+
+[[func]]
+name = "Fn_008629"
+addr = "8629"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3: 82A3[24]+0"
+
+[[func]]
+name = "Fn_00864A"
+addr = "864a"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3: 82A3[25]+0"
+
+[[func]]
+name = "Fn_00866B"
+addr = "866b"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3[26]+0 PPU helper (7165 hits, f0 cycle-exact boot)"
+
+[[func]]
+name = "Fn_008673"
+addr = "8673"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3+tier2: 82A3[22]+3,82A3[23]+3,82A3[24]+3,82A3[25]+3 (+1)"
+
+[[func]]
+name = "Fn_00868B"
+addr = "868b"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Boot-only PPU helper 82A3[27] (1 hit, cycle-exact boot)"
+
+[[func]]
+name = "Fn_008696"
+addr = "8696"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Boot/rare BG scroll helper 82A3[32..41]+0 (27 hits, 10x at f9)"
+
+[[func]]
+name = "Fn_0086B5"
+addr = "86b5"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3+tier2: 82A3[32]+3,82A3[33]+3,82A3[34]+3,82A3[35]+3 (+6)"
+
+[[func]]
+name = "Fn_008701"
+addr = "8701"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Boot-only BG helper 82A3[28]+0 (1 hit, cycle-exact boot)"
+
+[[func]]
+name = "Fn_008709"
+addr = "8709"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3: 82A3[28]+3"
+
+[[func]]
+name = "Fn_008721"
+addr = "8721"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Boot/rare BG helper 82A3[29]+0 (6 hits, cycle-exact boot)"
+
+[[func]]
+name = "Fn_008729"
+addr = "8729"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3: 82A3[29]+3"
+
+[[func]]
+name = "Fn_008751"
+addr = "8751"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Boot-only BG helper 82A3[30]+0 (1 hit, cycle-exact boot)"
+
+[[func]]
+name = "Fn_008759"
+addr = "8759"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3: 82A3[30]+3"
+
+[[func]]
+name = "Fn_008765"
+addr = "8765"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Boot-only BG helper 82A3[31]+0 (1 hit, cycle-exact boot)"
+
+[[func]]
+name = "Fn_00876D"
+addr = "876d"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3: 82A3[31]+3"
+
+[[func]]
+name = "Fn_0087AE"
+addr = "87ae"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "OAM clear (boot f0 cycle-exactness vs Pure-LLE)"
+
+[[func]]
+name = "Fn_0087D6"
+addr = "87d6"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "CGRAM clear (boot f9 cycle-exactness vs Pure-LLE)"
+
+[[func]]
+name = "Fn_0087EA"
+addr = "87ea"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Boot 64KB VRAM clear (frames 0-12 cycle-exactness vs Pure-LLE)"
+
+[[func]]
+name = "Fn_008803"
+addr = "8803"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3: 82A3[45]+0,82A3[45]+3"
+
+[[func]]
+name = "Fn_00888F"
+addr = "888f"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3[47]+0 VRAM/OAM queue enqueue (9571 hits, f17 cycle-exact boot)"
+
+[[func]]
+name = "Fn_0088E1"
+addr = "88e1"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3+tier2: 82A3[47]+3"
+
+[[func]]
+name = "Fn_0089A1"
+addr = "89a1"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3[47]+0 bitscan helper (9571 hits, f17 cycle-exact boot)"
+
+[[func]]
+name = "Fn_0089C2"
+addr = "89c2"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3+tier2: 82A3[48]+0"
+
+[[func]]
+name = "Fn_0089FC"
+addr = "89fc"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3+tier2: 82A3[48]+3"
+
+[[func]]
+name = "Fn_008A31"
+addr = "8a31"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3: 82A3[49]+3"
+
+[[func]]
+name = "Fn_008A49"
+addr = "8a49"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "82A3[49]+0 helper hit 3x at f3065 (preserve cycle alignment)"
+
+[[func]]
+name = "Fn_008A5A"
+addr = "8a5a"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Joypad auto-read poll ($4212.0) wrapper, $00:82A3[46]+0"
+
+[[func]]
+name = "Fn_008A62"
+addr = "8a62"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Joypad auto-read poll ($4212.0) loop, $00:82A3[46]+3"
+
+[[func]]
+name = "Fn_008BA6"
+addr = "8ba6"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "LZ77 wrapper (JSL $088000, auto_quiescent)"
+
+[[func]]
+name = "Fn_008BAB"
+addr = "8bab"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "LZ77 long wrapper (JSL $088000, auto_quiescent)"
+
+[[func]]
+name = "Fn_008BB0"
+addr = "8bb0"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Reset main loop entry (preserves boot auto_quiescent deadline)"
+
+[[func]]
+name = "Fn_008FC1"
+addr = "8fc1"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "One-time boot init (frames 11-32 cycle-exactness vs Pure-LLE)"
+
+[[func]]
+name = "Fn_00908B"
+addr = "908b"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Stage loader branch 1 (1 hit, f3134 auto_quiescent)"
+
+[[func]]
+name = "Fn_009106"
+addr = "9106"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Chapter 1 loader branch 4 (1 hit, f5523 auto_quiescent)"
+
+[[func]]
+name = "Fn_0092D7"
+addr = "92d7"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Chapter 1 loader branch 5 (1 hit, f5692 auto_quiescent)"
+
+[[func]]
+name = "Fn_0093F2"
+addr = "93f2"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "JSR $93F6; RTL trampoline (4-byte wrapper around force_lle Fn_0093F6, f119->f121 drift)"
+
+[[func]]
+name = "Fn_0093F6"
+addr = "93f6"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Boot WRAM/OAM init helper"
+
+[[func]]
+name = "Fn_00944C"
+addr = "944c"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Stage loader branch 3 (1 hit, f5242 auto_quiescent)"
+
+[[func]]
+name = "Fn_009492"
+addr = "9492"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Stage loader 00:9492 (1 hit, f5242 auto_quiescent)"
+
+[[func]]
+name = "Fn_0095F9"
+addr = "95f9"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Stage loader 00:95F9 -> 00:8BA6 (1 hit, f5274 auto_quiescent)"
+
+[[func]]
+name = "Fn_00973F"
+addr = "973f"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_00975C"
+addr = "975c"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_009851"
+addr = "9851"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_00995F"
+addr = "995f"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_0099C4"
+addr = "99c4"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_009A11"
+addr = "9a11"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1191"
+
+[[func]]
+name = "Fn_009A28"
+addr = "9a28"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1192"
+
+[[func]]
+name = "Fn_009BE9"
+addr = "9be9"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=2384"
+
+[[func]]
+name = "Fn_009C62"
+addr = "9c62"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1192"
+
+[[func]]
+name = "Fn_009CD4"
+addr = "9cd4"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_009CF0"
+addr = "9cf0"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=7164"
+
+[[func]]
+name = "Fn_009DBF"
+addr = "9dbf"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_009E47"
+addr = "9e47"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=7"
+
+[[func]]
+name = "Fn_009F26"
+addr = "9f26"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=5483"
+
+[[func]]
+name = "Fn_009FFD"
+addr = "9ffd"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=650"
+
+[[func]]
+name = "Fn_00A04C"
+addr = "a04c"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=1385"
+
+[[func]]
+name = "Fn_00A0CA"
+addr = "a0ca"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=1385"
+
+[[func]]
+name = "Fn_00A204"
+addr = "a204"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=1385"
+
+[[func]]
+name = "Fn_00A251"
+addr = "a251"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=1433"
+
+[[func]]
+name = "Fn_00A2CF"
+addr = "a2cf"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=1385"
+
+[[func]]
+name = "Fn_00A35A"
+addr = "a35a"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_00A395"
+addr = "a395"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_00A4F5"
+addr = "a4f5"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_00A5E6"
+addr = "a5e6"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_00A64E"
+addr = "a64e"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=803"
+
+[[func]]
+name = "Fn_00A825"
+addr = "a825"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=2"
+
+[[func]]
+name = "Fn_00A885"
+addr = "a885"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Caller of 00:8BA6 LZ77 (5 hits, f138 auto_quiescent)"
+
+[[func]]
+name = "Fn_00A8BB"
+addr = "a8bb"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_00A8E7"
+addr = "a8e7"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=2"
+
+[[func]]
+name = "Fn_00A97D"
+addr = "a97d"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=69"
+
+[[func]]
+name = "Fn_00AB16"
+addr = "ab16"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_00AB9D"
+addr = "ab9d"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_00ABD8"
+addr = "abd8"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_00AD1D"
+addr = "ad1d"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=5483"
+
+[[func]]
+name = "Fn_00AD3D"
+addr = "ad3d"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=5483"
+
+[[func]]
+name = "Fn_00AD9D"
+addr = "ad9d"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=8136"
+
+[[func]]
+name = "Fn_00AED7"
+addr = "aed7"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=5490"
+
+[[func]]
+name = "Fn_00AF5D"
+addr = "af5d"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=8136"
+
+[[func]]
+name = "Fn_00AFC7"
+addr = "afc7"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1647"
+
+[[func]]
+name = "Fn_00B184"
+addr = "b184"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=5483"
+
+[[func]]
+name = "Fn_00B273"
+addr = "b273"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=5490"
+
+[[func]]
+name = "Fn_00B4F7"
+addr = "b4f7"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=2"
+
+[[func]]
+name = "Fn_00B52E"
+addr = "b52e"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=879"
+
+[[func]]
+name = "Fn_00B622"
+addr = "b622"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=743"
+
+[[func]]
+name = "Fn_00B6EE"
+addr = "b6ee"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "LZ77 batch caller of 00:8BA6 (5 hits, preserves auto_quiescent)"
+
+[[func]]
+name = "Fn_00B77A"
+addr = "b77a"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Boot decompression init helper"
+
+[[func]]
+name = "Fn_00B78C"
+addr = "b78c"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "Palette/CGRAM table wrapper calling 00:B7E2 (18 hits, f1184 auto_quiescent)"
+
+[[func]]
+name = "Fn_00B790"
+addr = "b790"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=2"
+
+[[func]]
+name = "Fn_00B794"
+addr = "b794"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=2"
+
+[[func]]
+name = "Fn_00B7E2"
+addr = "b7e2"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "Palette/CGRAM setup calling 00:824C[0x2F] (22 hits, f17 cycle-exact)"
+
+[[func]]
+name = "Fn_00B8AD"
+addr = "b8ad"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Stage loader 00:B8AD (1 hit, f3134 auto_quiescent)"
+
+[[func]]
+name = "Fn_00B8DC"
+addr = "b8dc"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Stage loader 00:B8DC -> 00:8BA6 (3 hits, f3134 auto_quiescent)"
+
+[[func]]
+name = "Fn_00B8F1"
+addr = "b8f1"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=5"
+
+[[func]]
+name = "Fn_00BA37"
+addr = "ba37"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_00BB7E"
+addr = "bb7e"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 0
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_00BC28"
+addr = "bc28"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Stage loader 00:BC28 wrapper (2 hits, f3141 auto_quiescent)"
+
+[[func]]
+name = "Fn_00BC2C"
+addr = "bc2c"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Stage loader 00:BC2C -> 00:8BA6 (2 hits, f3141 auto_quiescent)"
+
+[[func]]
+name = "Fn_00BCBF"
+addr = "bcbf"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=2"
+
+[[func]]
+name = "Fn_00BD02"
+addr = "bd02"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_00BD66"
+addr = "bd66"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_00BE14"
+addr = "be14"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Tilemap/VRAM staging helper (6 hits, f137/f1270)"
+
+[[func]]
+name = "Fn_00BE50"
+addr = "be50"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=749"
+
+[[func]]
+name = "Fn_00BEA1"
+addr = "bea1"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=743"
+
+[[func]]
+name = "Fn_00BEB0"
+addr = "beb0"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 0
+note = "tier2 hits=6"
+
+[[func]]
+name = "Fn_00BFAB"
+addr = "bfab"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_00BFEA"
+addr = "bfea"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Boot palette/DMA helper"
+
+[[func]]
+name = "Fn_00C03F"
+addr = "c03f"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=1300"
+
+[[func]]
+name = "Fn_00C05D"
+addr = "c05d"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=1300"
+
+[[func]]
+name = "Fn_00C072"
+addr = "c072"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=4"
+
+[[func]]
+name = "Fn_00C097"
+addr = "c097"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=776"
+
+[[func]]
+name = "Fn_00C0D9"
+addr = "c0d9"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=528"
+
+[[func]]
+name = "Fn_00C186"
+addr = "c186"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=6"
+
+[[func]]
+name = "Fn_00C1A9"
+addr = "c1a9"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_00C1F7"
+addr = "c1f7"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_00C27D"
+addr = "c27d"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_00C430"
+addr = "c430"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_00C521"
+addr = "c521"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Mode7/stage init helper (4 hits)"
+
+[[func]]
+name = "Fn_00C558"
+addr = "c558"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=2615"
+
+[[func]]
+name = "Fn_00C619"
+addr = "c619"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_00C64D"
+addr = "c64d"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=5486"
+
+[[func]]
+name = "Fn_00C6F0"
+addr = "c6f0"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 0
+note = "tier2 hits=5"
+
+[[func]]
+name = "Fn_00C783"
+addr = "c783"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=5"
+
+[[func]]
+name = "Fn_00C7BD"
+addr = "c7bd"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=5"
+
+[[func]]
+name = "Fn_00CE05"
+addr = "ce05"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 0
+note = "tier2 hits=6"
+
+[[func]]
+name = "Fn_00CE41"
+addr = "ce41"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=15"
+
+[[func]]
+name = "Fn_00CE45"
+addr = "ce45"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=2"
+
+[[func]]
+name = "Fn_00CE49"
+addr = "ce49"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=26"
+
+[[func]]
+name = "Fn_00CE6F"
+addr = "ce6f"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=2"
+
+[[func]]
+name = "Fn_00CE90"
+addr = "ce90"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=2"
+
+[[func]]
+name = "Fn_00CEAE"
+addr = "ceae"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=4"
+
+[[func]]
+name = "Fn_00CEB2"
+addr = "ceb2"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=4"
+
+[[func]]
+name = "Fn_00CEDE"
+addr = "cede"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=7"
+
+[[func]]
+name = "Fn_00CEE2"
+addr = "cee2"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=7"
+
+[[func]]
+name = "Fn_00CF95"
+addr = "cf95"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=1116"
+
+[[func]]
+name = "Fn_00CF99"
+addr = "cf99"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=1116"
+
+[[func]]
+name = "Fn_00CF9E"
+addr = "cf9e"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=1116"
+
+[[func]]
+name = "Fn_00D283"
+addr = "d283"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=15"
+
+[[func]]
+name = "Fn_00D31D"
+addr = "d31d"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=2000"
+
+[[func]]
+name = "Fn_00D321"
+addr = "d321"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=2011"
+
+[[func]]
+name = "Fn_00D38E"
+addr = "d38e"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=1116"
+
+[[func]]
+name = "Fn_00D392"
+addr = "d392"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=3185"
+
+[[func]]
+name = "Fn_00E049"
+addr = "e049"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=48"
+
+[[func]]
+name = "Fn_00E04D"
+addr = "e04d"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=48"
+
+[[func]]
+name = "Fn_00E349"
+addr = "e349"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=55"
+
+[[func]]
+name = "Fn_00E34D"
+addr = "e34d"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=619"
+
+[[func]]
+name = "Fn_00E392"
+addr = "e392"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=5194"
+
+[[func]]
+name = "Fn_00E3D9"
+addr = "e3d9"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=36"
+
+[[func]]
+name = "Fn_00E3DD"
+addr = "e3dd"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=779"
+
+[[func]]
+name = "Fn_00E404"
+addr = "e404"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_00E408"
+addr = "e408"
+bank = 0x00
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_00E4F0"
+addr = "e4f0"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Stage load caller of 00:B6EE (1 hit, f119 auto_quiescent)"
+
+[[func]]
+name = "Fn_00E4FB"
+addr = "e4fb"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Trampoline calling 00:BFEA (5 hits)"
+
+[[func]]
+name = "Fn_00E506"
+addr = "e506"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Trampoline calling 00:BE14 (5 hits)"
+
+[[func]]
+name = "Fn_00E511"
+addr = "e511"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Boot/stage caller of 00:A885 (1 hit, f138 auto_quiescent)"
+
+[[func]]
+name = "Fn_00E51C"
+addr = "e51c"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Trampoline calling 00:C521 (2 hits)"
+
+[[func]]
+name = "Fn_00E527"
+addr = "e527"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=6283"
+
+[[func]]
+name = "Fn_00E532"
+addr = "e532"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=5"
+
+[[func]]
+name = "Fn_00E53D"
+addr = "e53d"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=4609"
+
+[[func]]
+name = "Fn_00E548"
+addr = "e548"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=4609"
+
+[[func]]
+name = "Fn_00E553"
+addr = "e553"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=4606"
+
+[[func]]
+name = "Fn_00E55E"
+addr = "e55e"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=4604"
+
+[[func]]
+name = "Fn_00E569"
+addr = "e569"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=4604"
+
+[[func]]
+name = "Fn_00E574"
+addr = "e574"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=4604"
+
+[[func]]
+name = "Fn_00E57F"
+addr = "e57f"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=4604"
+
+[[func]]
+name = "Fn_00E58A"
+addr = "e58a"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1736"
+
+[[func]]
+name = "Fn_00E595"
+addr = "e595"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=61"
+
+[[func]]
+name = "Fn_00E5A0"
+addr = "e5a0"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_00E5AB"
+addr = "e5ab"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_00E5B6"
+addr = "e5b6"
+bank = 0x00
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=449"
+
+[[func]]
+name = "Fn_018000"
+addr = "8000"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=2137"
+
+[[func]]
+name = "Fn_018089"
+addr = "8089"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=7965"
+
+[[func]]
+name = "Fn_0180C8"
+addr = "80c8"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=4453"
+
+[[func]]
+name = "Fn_0180EA"
+addr = "80ea"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=886"
+
+[[func]]
+name = "Fn_01811B"
+addr = "811b"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=60"
+
+[[func]]
+name = "Fn_018143"
+addr = "8143"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1197"
+
+[[func]]
+name = "Fn_018148"
+addr = "8148"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=488"
+
+[[func]]
+name = "Fn_01815C"
+addr = "815c"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=886"
+
+[[func]]
+name = "Fn_018196"
+addr = "8196"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_0182AC"
+addr = "82ac"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=619"
+
+[[func]]
+name = "Fn_01836C"
+addr = "836c"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=619"
+
+[[func]]
+name = "Fn_0183CD"
+addr = "83cd"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=616"
+
+[[func]]
+name = "Fn_01846E"
+addr = "846e"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=616"
+
+[[func]]
+name = "Fn_0184C3"
+addr = "84c3"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=3"
+
+[[func]]
+name = "Fn_0184E6"
+addr = "84e6"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=617"
+
+[[func]]
+name = "Fn_018530"
+addr = "8530"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=617"
+
+[[func]]
+name = "Fn_0185B0"
+addr = "85b0"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=616"
+
+[[func]]
+name = "Fn_018660"
+addr = "8660"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=619"
+
+[[func]]
+name = "Fn_01869B"
+addr = "869b"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=618"
+
+[[func]]
+name = "Fn_0186BF"
+addr = "86bf"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=617"
+
+[[func]]
+name = "Fn_0186E6"
+addr = "86e6"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_0186EA"
+addr = "86ea"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=620"
+
+[[func]]
+name = "Fn_01877F"
+addr = "877f"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Stage loader 01:877F (1 hit, f3134 auto_quiescent)"
+
+[[func]]
+name = "Fn_01890F"
+addr = "890f"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_01894E"
+addr = "894e"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_0189B5"
+addr = "89b5"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_018A61"
+addr = "8a61"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=678"
+
+[[func]]
+name = "Fn_018B3C"
+addr = "8b3c"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=619"
+
+[[func]]
+name = "Fn_018BB1"
+addr = "8bb1"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Chapter 1 loader 01:8BB1 wrapper (1 hit, f5693 auto_quiescent)"
+
+[[func]]
+name = "Fn_018BB5"
+addr = "8bb5"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Chapter 1 loader 01:8BB5 -> 00:BC28 (1 hit, f5693 auto_quiescent)"
+
+[[func]]
+name = "Fn_018C28"
+addr = "8c28"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_018C61"
+addr = "8c61"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_018F98"
+addr = "8f98"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=137"
+
+[[func]]
+name = "Fn_018FB8"
+addr = "8fb8"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=8"
+
+[[func]]
+name = "Fn_019077"
+addr = "9077"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=8"
+
+[[func]]
+name = "Fn_019235"
+addr = "9235"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=137"
+
+[[func]]
+name = "Fn_019253"
+addr = "9253"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=137"
+
+[[func]]
+name = "Fn_019276"
+addr = "9276"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=137"
+
+[[func]]
+name = "Fn_019BA7"
+addr = "9ba7"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_019C2C"
+addr = "9c2c"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_019C3A"
+addr = "9c3a"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_019CD5"
+addr = "9cd5"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_019DBE"
+addr = "9dbe"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_019F4E"
+addr = "9f4e"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=678"
+
+[[func]]
+name = "Fn_019F61"
+addr = "9f61"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=619"
+
+[[func]]
+name = "Fn_01A045"
+addr = "a045"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=619"
+
+[[func]]
+name = "Fn_01A1AF"
+addr = "a1af"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=2"
+
+[[func]]
+name = "Fn_01A646"
+addr = "a646"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=368"
+
+[[func]]
+name = "Fn_01A86D"
+addr = "a86d"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=5"
+
+[[func]]
+name = "Fn_01A89F"
+addr = "a89f"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=5"
+
+[[func]]
+name = "Fn_01A905"
+addr = "a905"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=7"
+
+[[func]]
+name = "Fn_01A91A"
+addr = "a91a"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=6"
+
+[[func]]
+name = "Fn_01A939"
+addr = "a939"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=368"
+
+[[func]]
+name = "Fn_01A943"
+addr = "a943"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=251"
+
+[[func]]
+name = "Fn_01AA7F"
+addr = "aa7f"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=251"
+
+[[func]]
+name = "Fn_01AC4B"
+addr = "ac4b"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=251"
+
+[[func]]
+name = "Fn_01AC62"
+addr = "ac62"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=251"
+
+[[func]]
+name = "Fn_01ACE9"
+addr = "ace9"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=14"
+
+[[func]]
+name = "Fn_01AD1B"
+addr = "ad1b"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_01B1A3"
+addr = "b1a3"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 0
+note = "tier2 hits=310"
+
+[[func]]
+name = "Fn_01B206"
+addr = "b206"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_01B23A"
+addr = "b23a"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_01B324"
+addr = "b324"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_01B38C"
+addr = "b38c"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=886"
+
+[[func]]
+name = "Fn_01B397"
+addr = "b397"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1132"
+
+[[func]]
+name = "Fn_01B5C3"
+addr = "b5c3"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1132"
+
+[[func]]
+name = "Fn_01B5D2"
+addr = "b5d2"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1132"
+
+[[func]]
+name = "Fn_01B607"
+addr = "b607"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1132"
+
+[[func]]
+name = "Fn_01B7EC"
+addr = "b7ec"
+bank = 0x01
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=488"
+
+[[func]]
+name = "Fn_01B7F0"
+addr = "b7f0"
+bank = 0x01
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=488"
+
+[[func]]
+name = "Fn_01B883"
+addr = "b883"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=252"
+
+[[func]]
+name = "Fn_01B963"
+addr = "b963"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=266"
+
+[[func]]
+name = "Fn_01BABB"
+addr = "babb"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=266"
+
+[[func]]
+name = "Fn_01BB39"
+addr = "bb39"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=292"
+
+[[func]]
+name = "Fn_01BC54"
+addr = "bc54"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=296"
+
+[[func]]
+name = "Fn_01BD70"
+addr = "bd70"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=266"
+
+[[func]]
+name = "Fn_01BE3A"
+addr = "be3a"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=266"
+
+[[func]]
+name = "Fn_01BE78"
+addr = "be78"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=518"
+
+[[func]]
+name = "Fn_01BEA6"
+addr = "bea6"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=532"
+
+[[func]]
+name = "Fn_01BEEC"
+addr = "beec"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=292"
+
+[[func]]
+name = "Fn_01C004"
+addr = "c004"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=885"
+
+[[func]]
+name = "Fn_01C00F"
+addr = "c00f"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1185"
+
+[[func]]
+name = "Fn_01C0AE"
+addr = "c0ae"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=955"
+
+[[func]]
+name = "Fn_01C2FC"
+addr = "c2fc"
+bank = 0x01
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=1910"
+
+[[func]]
+name = "Fn_01C338"
+addr = "c338"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=558"
+
+[[func]]
+name = "Fn_01FA89"
+addr = "fa89"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Chapter 1 loader 01:FA89 -> 00:8BAB (1 hit, f5623 auto_quiescent)"
+
+[[func]]
+name = "Fn_01FD44"
+addr = "fd44"
+bank = 0x01
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_038000"
+addr = "8000"
+bank = 0x03
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Chapter 1 loader 03:8000 -> 00:8BAB (1 hit, f5603 auto_quiescent)"
+
+[[func]]
+name = "Fn_0380C6"
+addr = "80c6"
+bank = 0x03
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=3"
+
+[[func]]
+name = "Fn_038121"
+addr = "8121"
+bank = 0x03
+emit = false
+entry_m = 1
+entry_x = 0
+note = "tier2 hits=3"
+
+[[func]]
+name = "Fn_038138"
+addr = "8138"
+bank = 0x03
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=3"
+
+[[func]]
+name = "Fn_03817F"
+addr = "817f"
+bank = 0x03
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_03831C"
+addr = "831c"
+bank = 0x03
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1114"
+
+[[func]]
+name = "Fn_0383E2"
+addr = "83e2"
+bank = 0x03
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_03845F"
+addr = "845f"
+bank = 0x03
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_038848"
+addr = "8848"
+bank = 0x03
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_039E30"
+addr = "9e30"
+bank = 0x03
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_03A1AB"
+addr = "a1ab"
+bank = 0x03
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=5483"
+
+[[func]]
+name = "Fn_03A246"
+addr = "a246"
+bank = 0x03
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_03A2DC"
+addr = "a2dc"
+bank = 0x03
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=137"
+
+[[func]]
+name = "Fn_03A310"
+addr = "a310"
+bank = 0x03
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_03A3DA"
+addr = "a3da"
+bank = 0x03
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_03A68A"
+addr = "a68a"
+bank = 0x03
+emit = false
+entry_m = 1
+entry_x = 0
+note = "tier2 hits=49"
+
+[[func]]
+name = "Fn_03B5A9"
+addr = "b5a9"
+bank = 0x03
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=2"
+
+[[func]]
+name = "Fn_03B65F"
+addr = "b65f"
+bank = 0x03
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=62"
+
+[[func]]
+name = "Fn_03B6EF"
+addr = "b6ef"
+bank = 0x03
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=1010"
+
+[[func]]
+name = "Fn_03B803"
+addr = "b803"
+bank = 0x03
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=500"
+
+[[func]]
+name = "Fn_03B880"
+addr = "b880"
+bank = 0x03
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=5"
+
+[[func]]
+name = "Fn_03B884"
+addr = "b884"
+bank = 0x03
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=5"
+
+[[func]]
+name = "Fn_03B928"
+addr = "b928"
+bank = 0x03
+emit = false
+entry_m = 1
+entry_x = 0
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_03C00A"
+addr = "c00a"
+bank = 0x03
+emit = false
+entry_m = 0
+entry_x = 0
+note = "Boot SRAM slot checksum helper (frames 10-12 cycle-exactness)"
+
+[[func]]
+name = "Fn_03C076"
+addr = "c076"
+bank = 0x03
+emit = false
+entry_m = 0
+entry_x = 0
+note = "Boot SRAM checksum helper #2 (frame 11, 3 hits, cycle-exact vs Pure-LLE)"
+
+[[func]]
+name = "Fn_03C0A2"
+addr = "c0a2"
+bank = 0x03
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Boot SRAM verify (frames 10-12 cycle-exactness vs Pure-LLE)"
+
+[[func]]
+name = "Fn_03C152"
+addr = "c152"
+bank = 0x03
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_03C20F"
+addr = "c20f"
+bank = 0x03
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_03C532"
+addr = "c532"
+bank = 0x03
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=6"
+
+[[func]]
+name = "Fn_03C5D4"
+addr = "c5d4"
+bank = 0x03
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=1116"
+
+[[func]]
+name = "Fn_03F0AF"
+addr = "f0af"
+bank = 0x03
+emit = false
+entry_m = 1
+entry_x = 0
+note = "tier2 hits=902"
+
+[[func]]
+name = "Fn_03F176"
+addr = "f176"
+bank = 0x03
+emit = false
+entry_m = 1
+entry_x = 0
+note = "tier2 hits=786"
+
+[[func]]
+name = "Fn_03F53B"
+addr = "f53b"
+bank = 0x03
+emit = false
+entry_m = 1
+entry_x = 0
+note = "tier2 hits=1161"
+
+[[func]]
+name = "Fn_048000"
+addr = "8000"
+bank = 0x04
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=886"
+
+[[func]]
+name = "Fn_048050"
+addr = "8050"
+bank = 0x04
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_048075"
+addr = "8075"
+bank = 0x04
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=886"
+
+[[func]]
+name = "Fn_048109"
+addr = "8109"
+bank = 0x04
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=886"
+
+[[func]]
+name = "Fn_048126"
+addr = "8126"
+bank = 0x04
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=886"
+
+[[func]]
+name = "Fn_0482B9"
+addr = "82b9"
+bank = 0x04
+emit = true
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=886"
+
+[[func]]
+name = "Fn_0482D5"
+addr = "82d5"
+bank = 0x04
+emit = true
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=886"
+
+[[func]]
+name = "Fn_04FEA4"
+addr = "fea4"
+bank = 0x04
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=9"
+
+[[func]]
+name = "Fn_04FEA9"
+addr = "fea9"
+bank = 0x04
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=9"
+
+[[func]]
+name = "Fn_04FEAE"
+addr = "feae"
+bank = 0x04
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=9"
+
+[[func]]
+name = "Fn_04FEB3"
+addr = "feb3"
+bank = 0x04
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=9"
+
+[[func]]
+name = "Fn_04FEB8"
+addr = "feb8"
+bank = 0x04
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=879"
+
+[[func]]
+name = "Fn_04FEBD"
+addr = "febd"
+bank = 0x04
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=885"
+
+[[func]]
+name = "Fn_04FEC2"
+addr = "fec2"
+bank = 0x04
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_068013"
+addr = "8013"
+bank = 0x06
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Chapter 1 loader 06:8013 -> 00:8BAB (1 hit, f5619 auto_quiescent)"
+
+[[func]]
+name = "Fn_0681F1"
+addr = "81f1"
+bank = 0x06
+emit = true
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_0681FE"
+addr = "81fe"
+bank = 0x06
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_068272"
+addr = "8272"
+bank = 0x06
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_068A67"
+addr = "8a67"
+bank = 0x06
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=620"
+
+[[func]]
+name = "Fn_068B5A"
+addr = "8b5a"
+bank = 0x06
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=620"
+
+[[func]]
+name = "Fn_068BCE"
+addr = "8bce"
+bank = 0x06
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=620"
+
+[[func]]
+name = "Fn_068CAE"
+addr = "8cae"
+bank = 0x06
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=91"
+
+[[func]]
+name = "Fn_068DB9"
+addr = "8db9"
+bank = 0x06
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=91"
+
+[[func]]
+name = "Fn_068E2C"
+addr = "8e2c"
+bank = 0x06
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=91"
+
+[[func]]
+name = "Fn_068EA9"
+addr = "8ea9"
+bank = 0x06
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=91"
+
+[[func]]
+name = "Fn_068F17"
+addr = "8f17"
+bank = 0x06
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=91"
+
+[[func]]
+name = "Fn_068F92"
+addr = "8f92"
+bank = 0x06
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_0690F4"
+addr = "90f4"
+bank = 0x06
+emit = true
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_0692C0"
+addr = "92c0"
+bank = 0x06
+emit = true
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=3187"
+
+[[func]]
+name = "Fn_069330"
+addr = "9330"
+bank = 0x06
+emit = true
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=2"
+
+[[func]]
+name = "Fn_0693DB"
+addr = "93db"
+bank = 0x06
+emit = true
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=2"
+
+[[func]]
+name = "Fn_0694C5"
+addr = "94c5"
+bank = 0x06
+emit = true
+entry_m = 1
+entry_x = 0
+note = "tier2 hits=2"
+
+[[func]]
+name = "Fn_069538"
+addr = "9538"
+bank = 0x06
+emit = true
+entry_m = 1
+entry_x = 0
+note = "tier2 hits=2"
+
+[[func]]
+name = "Fn_0696D5"
+addr = "96d5"
+bank = 0x06
+emit = true
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=2"
+
+[[func]]
+name = "Fn_069770"
+addr = "9770"
+bank = 0x06
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=886"
+
+[[func]]
+name = "Fn_069943"
+addr = "9943"
+bank = 0x06
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_06F4D7"
+addr = "f4d7"
+bank = 0x06
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_06F51C"
+addr = "f51c"
+bank = 0x06
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_06F5B6"
+addr = "f5b6"
+bank = 0x06
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_06F62D"
+addr = "f62d"
+bank = 0x06
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_06F667"
+addr = "f667"
+bank = 0x06
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_06F6E7"
+addr = "f6e7"
+bank = 0x06
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_06F722"
+addr = "f722"
+bank = 0x06
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_06F79B"
+addr = "f79b"
+bank = 0x06
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Intro LZ77 upload helper 2 calling 00:8BAB (1 hit, f1184 auto_quiescent)"
+
+[[func]]
+name = "Fn_06FA03"
+addr = "fa03"
+bank = 0x06
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Intro LZ77 upload helper 1 calling 00:8BAB (1 hit, f1181 auto_quiescent)"
+
+[[func]]
+name = "Fn_06FA79"
+addr = "fa79"
+bank = 0x06
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Stage loader 06:FA79 -> 00:8BAB (1 hit, f3174 auto_quiescent)"
+
+[[func]]
+name = "Fn_06FBAA"
+addr = "fbaa"
+bank = 0x06
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_06FC52"
+addr = "fc52"
+bank = 0x06
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_078000"
+addr = "8000"
+bank = 0x07
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=886"
+
+[[func]]
+name = "Fn_078E24"
+addr = "8e24"
+bank = 0x07
+emit = true
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=886"
+
+[[func]]
+name = "Fn_078E66"
+addr = "8e66"
+bank = 0x07
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=886"
+
+[[func]]
+name = "Fn_088000"
+addr = "8000"
+bank = 0x08
+emit = false
+entry_m = 0
+entry_x = 0
+note = "Multi-frame LZ77 decompressor (cycle-exactness)"
+
+[[func]]
+name = "Fn_088004"
+addr = "8004"
+bank = 0x08
+emit = false
+entry_m = 0
+entry_x = 0
+note = "Multi-frame LZ77 decompressor entry 2"
+
+[[func]]
+name = "Fn_08820B"
+addr = "820b"
+bank = 0x08
+emit = false
+entry_m = 0
+entry_x = 0
+note = "LZ77 decompression helper"
+
+[[func]]
+name = "Fn_1DB375"
+addr = "b375"
+bank = 0x1d
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_1DB3F8"
+addr = "b3f8"
+bank = 0x1d
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_1DD22E"
+addr = "d22e"
+bank = 0x1d
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_1DD232"
+addr = "d232"
+bank = 0x1d
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_1DD2AC"
+addr = "d2ac"
+bank = 0x1d
+emit = true
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_1DD406"
+addr = "d406"
+bank = 0x1d
+emit = true
+entry_m = 1
+entry_x = 0
+note = "tier2 hits=11"
+
+[[func]]
+name = "Fn_1E8000"
+addr = "8000"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=7963"
+
+[[func]]
+name = "Fn_1E8088"
+addr = "8088"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=74"
+
+[[func]]
+name = "Fn_1E8106"
+addr = "8106"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=325"
+
+[[func]]
+name = "Fn_1E8D93"
+addr = "8d93"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=929"
+
+[[func]]
+name = "Fn_1E8E0F"
+addr = "8e0f"
+bank = 0x1e
+emit = false
+entry_m = 0
+entry_x = 0
+note = "tier2 hits=929"
+
+[[func]]
+name = "Fn_1E8FAC"
+addr = "8fac"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 0
+note = "tier2 hits=21"
+
+[[func]]
+name = "Fn_1E8FCA"
+addr = "8fca"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 0
+note = "tier2 hits=21"
+
+[[func]]
+name = "Fn_1E9C83"
+addr = "9c83"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=619"
+
+[[func]]
+name = "Fn_1E9EFB"
+addr = "9efb"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_1E9FA7"
+addr = "9fa7"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_1E9FF4"
+addr = "9ff4"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_1EA06F"
+addr = "a06f"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_1EAF5F"
+addr = "af5f"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=9"
+
+[[func]]
+name = "Fn_1EB01D"
+addr = "b01d"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=9"
+
+[[func]]
+name = "Fn_1EB1EC"
+addr = "b1ec"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=9"
+
+[[func]]
+name = "Fn_1EB328"
+addr = "b328"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=9"
+
+[[func]]
+name = "Fn_1EB3BF"
+addr = "b3bf"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=879"
+
+[[func]]
+name = "Fn_1EB635"
+addr = "b635"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=885"
+
+[[func]]
+name = "Fn_1EBC31"
+addr = "bc31"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_1EC697"
+addr = "c697"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_1EC6AF"
+addr = "c6af"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=488"
+
+[[func]]
+name = "Fn_1EC73A"
+addr = "c73a"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_1EC8B8"
+addr = "c8b8"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Title/chapter setup caller of 00:E4F0 (1 hit, f119 auto_quiescent)"
+
+[[func]]
+name = "Fn_1EC97D"
+addr = "c97d"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Mode7->Title transition script w/ $4212 poll (1 hit at f1260)"
+
+[[func]]
+name = "Fn_1ECA78"
+addr = "ca78"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_1ECB3D"
+addr = "cb3d"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Mode7/intro stage load script (1 hit, f1166-1188 auto_quiescent)"
+
+[[func]]
+name = "Fn_1ECC29"
+addr = "cc29"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Intro LZ77 stage caller (1 hit, f1181 auto_quiescent)"
+
+[[func]]
+name = "Fn_1ECC3C"
+addr = "cc3c"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_1ECD35"
+addr = "cd35"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Title screen NMI loop orchestrator (1 hit, f3065 cycle-exact exit)"
+
+[[func]]
+name = "Fn_1ED1FA"
+addr = "d1fa"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_1ED299"
+addr = "d299"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=61"
+
+[[func]]
+name = "Fn_1ED30D"
+addr = "d30d"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Stage loader branch 2 (1 hit, f3145 auto_quiescent)"
+
+[[func]]
+name = "Fn_1ED3B6"
+addr = "d3b6"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Stage loader 1E:D3B6 (1 hit, f3145 auto_quiescent)"
+
+[[func]]
+name = "Fn_1ED4D6"
+addr = "d4d6"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Stage loader 1E:D4D6 (1 hit, f3174 auto_quiescent)"
+
+[[func]]
+name = "Fn_1ED4E5"
+addr = "d4e5"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_1ED561"
+addr = "d561"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1197"
+
+[[func]]
+name = "Fn_1ED56E"
+addr = "d56e"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1197"
+
+[[func]]
+name = "Fn_1ED651"
+addr = "d651"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_1ED725"
+addr = "d725"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_1EDA00"
+addr = "da00"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_1EDA18"
+addr = "da18"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=61"
+
+[[func]]
+name = "Fn_1EDA9F"
+addr = "da9f"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1197"
+
+[[func]]
+name = "Fn_1EDEA4"
+addr = "dea4"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_1EE3A0"
+addr = "e3a0"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_1EE3DF"
+addr = "e3df"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_1EE908"
+addr = "e908"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_1EEEBF"
+addr = "eebf"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_1EF8A7"
+addr = "f8a7"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "One-time boot SPC700 setup (frame 32 cycle-exactness)"
+
+[[func]]
+name = "Fn_1EF8B4"
+addr = "f8b4"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_1EF8D2"
+addr = "f8d2"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "Boot SPC700 setup caller of 1E:F8D6 (1 hit, f151 auto_quiescent)"
+
+[[func]]
+name = "Fn_1EF8D6"
+addr = "f8d6"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "SPC700 driver loader calling 26:8000 (5 hits, f151 auto_quiescent)"
+
+[[func]]
+name = "Fn_1EF927"
+addr = "f927"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "SPC700 command wrapper calling 1E:F92B (5 hits)"
+
+[[func]]
+name = "Fn_1EF92B"
+addr = "f92b"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "SPC700 command caller of 26:8000 (6 hits)"
+
+[[func]]
+name = "Fn_1EF93C"
+addr = "f93c"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_1EF99C"
+addr = "f99c"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "SPC700 command wrapper calling 1E:F9A0 (2 hits, f3065 auto_quiescent)"
+
+[[func]]
+name = "Fn_1EF9A0"
+addr = "f9a0"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "SPC700 command caller of 26:8000 (2 hits, f3065 auto_quiescent)"
+
+[[func]]
+name = "Fn_1EF9BD"
+addr = "f9bd"
+bank = 0x1e
+emit = false
+entry_m = 0
+entry_x = 0
+note = "SPC700 command wrapper calling 26:8000 (M0X0)"
+
+[[func]]
+name = "Fn_1EF9CE"
+addr = "f9ce"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "SPC700 command wrapper calling 1E:F9D2 (4 hits)"
+
+[[func]]
+name = "Fn_1EF9D2"
+addr = "f9d2"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "SPC700 command wrapper calling 26:8000 (M1X1)"
+
+[[func]]
+name = "Fn_1EF9E7"
+addr = "f9e7"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 0
+note = "SPC700 command wrapper calling 1E:F9EB (12 hits)"
+
+[[func]]
+name = "Fn_1EF9EB"
+addr = "f9eb"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 0
+note = "SPC700 command wrapper calling 26:8000 (M1X0/M1X1)"
+
+[[func]]
+name = "Fn_1EFA02"
+addr = "fa02"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "SPC700 command wrapper calling 26:8000 (M1X1)"
+
+[[func]]
+name = "Fn_1EFA11"
+addr = "fa11"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_1EFA3B"
+addr = "fa3b"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=1"
+
+[[func]]
+name = "Fn_1EFAF8"
+addr = "faf8"
+bank = 0x1e
+emit = false
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
+
+[[func]]
+name = "Fn_268000"
+addr = "8000"
+bank = 0x26
+emit = false
+entry_m = 1
+entry_x = 1
+note = "SPC700 IPL upload/driver entry (frames 32-192 cycle-exactness)"
+
+[[func]]
+name = "Fn_26801D"
+addr = "801d"
+bank = 0x26
+emit = false
+entry_m = 0
+entry_x = 0
+note = "SPC700 driver dispatch (cycle-exactness)"
+
+[[func]]
+name = "Fn_2680E3"
+addr = "80e3"
+bank = 0x26
+emit = false
+entry_m = 1
+entry_x = 0
+note = "SPC700 driver helper (cycle-exactness)"
+
+[[func]]
+name = "Fn_2680F6"
+addr = "80f6"
+bank = 0x26
+emit = false
+entry_m = 1
+entry_x = 0
+note = "SPC700 driver helper (cycle-exactness)"
+
+[[func]]
+name = "Fn_26811C"
+addr = "811c"
+bank = 0x26
+emit = false
+entry_m = 1
+entry_x = 0
+note = "SPC700 driver helper (cycle-exactness)"
+
+[[func]]
+name = "Fn_268255"
+addr = "8255"
+bank = 0x26
+emit = false
+entry_m = 1
+entry_x = 0
+note = "SPC700 driver helper (cycle-exactness)"
+
+[[func]]
+name = "Fn_268278"
+addr = "8278"
+bank = 0x26
+emit = false
+entry_m = 1
+entry_x = 0
+note = "SPC700 driver helper (cycle-exactness)"
+
+[[func]]
+name = "Fn_2682ED"
+addr = "82ed"
+bank = 0x26
+emit = false
+entry_m = 0
+entry_x = 0
+note = "SPC700 handshake loop $26:8314 (cycle-exactness)"
+
+[[func]]
+name = "Fn_26836F"
+addr = "836f"
+bank = 0x26
+emit = false
+entry_m = 1
+entry_x = 0
+note = "SPC700 handshake helper (cycle-exactness)"
+
+[[func]]
+name = "Fn_2683EC"
+addr = "83ec"
+bank = 0x26
+emit = false
+entry_m = 1
+entry_x = 0
+note = "SPC700 handshake helper (cycle-exactness)"
+
+[[func]]
+name = "Fn_26841D"
+addr = "841d"
+bank = 0x26
+emit = false
+entry_m = 1
+entry_x = 0
+note = "SPC700 handshake helper (cycle-exactness)"
+
+[[func]]
+name = "Fn_27F400"
+addr = "f400"
+bank = 0x27
+emit = true
+entry_m = 1
+entry_x = 1
+note = "tier2 hits=742"
